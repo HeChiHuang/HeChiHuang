@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="assets/header.svg" alt="HuangTypeByte · 四川大学 · 软件工程" />
+  <img width="100%" src="assets/header.svg" alt="HuangTypeByte · SCU SE" />
 </div>
 
 <div align="center">
@@ -10,14 +10,13 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=HeChiHuang&style=flat-square&color=0B74CC&label=Profile+Views" alt="profile views" />
-  <img src="https://img.shields.io/badge/SCU-Software%20Engineering-0B74CC?style=flat-square" alt="SCU Software Engineering" />
+  <img src="https://img.shields.io/badge/SCU-SE-0B74CC?style=flat-square" alt="SCU SE" />
   <img src="https://img.shields.io/badge/Focus-Developer%20Tools%20%C2%B7%20LLM-9244E5?style=flat-square" alt="focus" />
-  <img src="https://img.shields.io/badge/Now-CrystDo-0B74CC?style=flat-square" alt="now" />
 </div>
 
 ## 关于我
 
-- 四川大学软件工程大三在读。
+- 四川大学软件工程在读。
 - 比起同时铺五个半成品，更想把一个东西做完整：数据模型、后端、桌面端、手机端都是同一件事的四个面。
 - 现在主要精力放在 [CrystDo](https://github.com/HeChiHuang/CrystDo) 上——一个把散落笔记收拢、并且能看出结构的本地优先工具。
 - 同时在补基础：手写数据结构、刷题记录都放在公开仓库里，过程比结论重要。
@@ -53,7 +52,7 @@
 | [My-LeetCode-Answer](https://github.com/HeChiHuang/My-LeetCode-Answer) | 刷题记录（Java） |
 
 <div align="center">
-  <sub>笔记 → 结构 → 图。慢慢来，但要做完。</sub>
+  <sub><em>—— 求不被AI大人踢死</em></sub>
 </div>
 
 <!--
