@@ -11,10 +11,9 @@
 ## 关于我
 
 - 四川大学软件工程在读。
-- 比起同时铺五个半成品，更想把一个东西做完整：数据模型、后端、桌面端、手机端都是同一件事的四个面。
-- 同时在补基础：手写数据结构、刷题记录都放在公开仓库里，过程比结论重要。
+- 手残coding之人
 
-## 主力项目
+## 目前正在更新：
 
 ### 🧊 [CrystDo](https://github.com/HeChiHuang/CrystDo)
 
@@ -33,16 +32,6 @@
 <div align="left">
   <img src="https://skillicons.dev/icons?i=ts,react,electron,vite,tailwind,go,java,python,nodejs,mysql,redis,docker,linux,git&perline=14" alt="tech stack" />
 </div>
-
-## 其他仓库
-
-| 仓库 | 是什么 |
-| --- | --- |
-| [iMusic_Harmony](https://github.com/HeChiHuang/iMusic_Harmony) | 鸿蒙上的音乐软件，ArkTS 工程实践 |
-| [AI-Agent-Scaffold](https://github.com/HeChiHuang/AI-Agent-Scaffold) | 用 AI Agent 快速起项目的脚手架（Java） |
-| [Huang-Takeout](https://github.com/HeChiHuang/Huang-Takeout) | 外卖系统的工程化练习（Java） |
-| [My-Data-Structure](https://github.com/HeChiHuang/My-Data-Structure) | 学习期手写的数据结构 |
-| [My-LeetCode-Answer](https://github.com/HeChiHuang/My-LeetCode-Answer) | 刷题记录（Java） |
 
 <div align="center">
   <sub><em>—— 求不被AI大人踢死</em></sub>
