@@ -3,12 +3,6 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/HeChiHuang">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3400&pause=900&color=9244E5&center=true&vCenter=true&width=620&lines=把散落的笔记收进一个地方;读文档时顺手画出一张架构图;一个人自托管的笔记系统" alt="typing" />
-  </a>
-</div>
-
-<div align="center">
   <img src="https://komarev.com/ghpvc/?username=HeChiHuang&style=flat-square&color=0B74CC&label=Profile+Views" alt="profile views" />
   <img src="https://img.shields.io/badge/SCU-SE-0B74CC?style=flat-square" alt="SCU SE" />
   <img src="https://img.shields.io/badge/Focus-Developer%20Tools%20%C2%B7%20LLM-9244E5?style=flat-square" alt="focus" />
